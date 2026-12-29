@@ -33,7 +33,7 @@ python scripts/extra-evaluation.py
 ```
 The evaluator uses temporary DBs, separate processes, 50 simultaneous threads, an isolated intentionally insecure/synchronous baseline, and real local monitor state. It needs httpx and optionally Playwright + a working Chromium executable (set CHROMIUM_PATH). If browser is unavailable it renders actual monitor JSON to a labeled visual snapshot using Pillow. Unit/evaluation test data are synthetic and passwords are ephemeral. Accelerated load uses 0.5s jobs; separate normal test uses 30s. Do not present accelerated timings as default-production measurements.
 
-See [re-verification report](docs/RECHECK_REPORT.md) for new actual PostgreSQL, Locust, browser screenshots, and local dependency/secret scanning results. The PDF accepts Locust. Run full Compose and remaining CI checks before submission.
+See [re-verification report](docs/RECHECK_REPORT.md) for new actual PostgreSQL, Locust, browser screenshots, and local dependency/secret scanning results. The PDF accepts Locust. See the private GitHub Actions verification evidence in [CI verification](docs/CI_VERIFICATION.md).
 
 ## Task mapping
 | Task | Implementation and evidence |
@@ -47,6 +47,7 @@ See [re-verification report](docs/RECHECK_REPORT.md) for new actual PostgreSQL, 
 | 7 DevSecOps | .github/workflows/ci.yml, local alert rules and runbook |
 
 ## Deliverables
+- [Final GitHub Actions verification and assignment acceptance matrix](docs/CI_VERIFICATION.md): all four CI jobs passed, real Compose deployment/rollback, edge controls, native alerts and security scans.
 - [Latest re-verification report](docs/RECHECK_REPORT.md): real PostgreSQL and Locust results, browser screenshots and scan output.
 - [System architecture](docs/system-architecture.png) and [trust boundaries](docs/security-architecture.png), editable Graphviz DOT sources.
 - [Security assessment and findings](docs/SECURITY.md), [risk visual](docs/risk-assessment.png).
@@ -55,4 +56,4 @@ See [re-verification report](docs/RECHECK_REPORT.md) for new actual PostgreSQL, 
 - [AI disclosure and independent verification checklist](docs/AI_DISCLOSURE.md).
 
 ## Limitations
-Loopback demo, no public TLS, production auth and bot protection need hardening; proof-of-work is not proof of humanity. API process-local counters/challenges are not distributed. Actual PostgreSQL 16.2 role/RLS tests, browser workflow, live independent-monitor browser screenshots, Locust, pip-audit and detect-secrets were verified in a non-container recheck. Native Nginx, Prometheus, Grafana, Alertmanager and full Compose remain runtime-pending; GitHub Actions, Gitleaks history and Trivy image scans remain pending. No fabricated evidence. Earlier rendered snapshots remain labeled as such. Default Docker images and dependency constraints are not immutable lockfiles; release requires vulnerability review, pinned image digests/actions and backups. No real billing or AI service. Read AI disclosure before submission.
+Loopback demo, no public TLS, production auth and bot protection need hardening; proof-of-work is not proof of humanity. API process-local counters/challenges are not distributed. Actual PostgreSQL 16.2 role/RLS tests, browser workflow, live independent-monitor browser screenshots, Locust, pip-audit and detect-secrets were verified in a non-container recheck. The full Compose stack, native edge and monitoring services, GitHub Actions and security scanning were subsequently exercised on the private repository; see [CI verification](docs/CI_VERIFICATION.md) for the exact results and limitations. No fabricated evidence. Earlier rendered snapshots remain labeled as such. Default Docker images and dependency constraints are not immutable lockfiles; release requires vulnerability review, pinned image digests/actions and backups. No real billing or AI service. Read AI disclosure before submission.

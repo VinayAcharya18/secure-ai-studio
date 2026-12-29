@@ -27,7 +27,7 @@ docker compose exec -T api python - < scripts/seed-load.py > scripts/load-accoun
 k6 run scripts/load.js --summary-export docs/evidence/k6-summary.json
 rm scripts/load-accounts.json
 ```
-Watch queue and worker dashboard while 50 VUs submit one job each. Allow 50 jobs to drain (4 workers, 30–90s each, can take >10 minutes). A runnable Python comparison uses accelerated 0.5s generation explicitly; do not equate those results to default timing. CI runs PostgreSQL check at 1s for speed. Actual Locust comparison now fulfills the named load-tool requirement; see RECHECK_REPORT.md. Full Compose, native Grafana, Alertmanager and image/Git-history scan evidence remain pending.
+Watch queue and worker dashboard while 50 VUs submit one job each. Allow 50 jobs to drain (4 workers, 30–90s each, can take >10 minutes). A runnable Python comparison uses accelerated 0.5s generation explicitly; do not equate those results to default timing. CI runs PostgreSQL check at 1s for speed. Actual Locust comparison now fulfills the named load-tool requirement; see RECHECK_REPORT.md. See [CI verification](CI_VERIFICATION.md) for subsequent full Compose, monitor and scan tests.
 
 ## Full-stack smoke verification
-After deployment use python scripts/compose-smoke.py from repository root (requires httpx). It checks edge health and protections, worker/monitor, Prometheus scrape targets, Grafana and Alertmanager readiness. The script is prepared, not yet run in Docker. CI now calls it automatically.
+After deployment use python scripts/compose-smoke.py from repository root (requires httpx). It checks edge health and protections, worker/monitor, Prometheus scrape targets, Grafana and Alertmanager readiness. CI executes this script and tests the native alert path with scripts/compose-alert-check.py on a disposable stack; see [CI verification](CI_VERIFICATION.md). Never stop a worker on production for this experiment.

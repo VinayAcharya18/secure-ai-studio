@@ -34,9 +34,9 @@ python scripts/compose-smoke.py
 See docs/RUNBOOKS.md for dashboard links, k6, alert capture, rollback, and cleanup. The Docker run is a gate: verify all services and fix/retest failures if they occur. Confirm PostgreSQL RLS in Docker and real Nginx behavior. Actual independent monitor browser screenshots already exist; optionally capture native Grafana and Alertmanager evidence.
 
 ## Step 4 — Verify scans and upload (only after review)
-Create your own GitHub repository, keep it private during verification, commit the project files (not .env), and push. GitHub Actions will run tests, the Compose integration, dependency scan, secret scan and container scan. Review results. Resolve or document findings; require successful blocking checks. When satisfied, make links viewable as instructed by the recruiter and submit yourself.
+The project has been uploaded to the candidate-authorized private repository. GitHub Actions has executed tests, Compose integration, dependency, secret and image scans; see [CI verification](docs/CI_VERIFICATION.md). Review results and source code personally. Resolve or document findings; require successful blocking checks. When satisfied, make links viewable as instructed by the recruiter and submit yourself.
 
-The recruiter email says Conversely but the supplied PDF says EDXSO. Confirm this is the intended assignment. No repository or form has been published or submitted by the assistant.
+The recruiter email says Conversely but the supplied PDF says EDXSO. Confirm this is the intended assignment. The repository remains private. No repository has been made public and no form has been submitted by the assistant.
 
 ## What you should be able to explain
 - Why durable SQL queue + separate worker, not two-phase Redis publication; exactly-once credit settlement, not guaranteed exactly-once processing.

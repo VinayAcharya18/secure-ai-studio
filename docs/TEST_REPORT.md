@@ -1,5 +1,5 @@
 # Original test report — actual local execution
-**Update:** The latest real PostgreSQL, Locust, actual browser visual evidence and local scan results supersede earlier pending statuses. See the [re-verification report](RECHECK_REPORT.md). Historical results below are retained without altering measurements.
+**Update:** The latest real PostgreSQL, Locust, actual browser visual evidence and local scan results supersede earlier pending statuses. See the [re-verification report](RECHECK_REPORT.md). Historical results below are retained without altering measurements. Subsequent [private GitHub Actions verification](CI_VERIFICATION.md) supersedes earlier Docker and scan statuses.
 **Scope:** synthetic, owned loopback demo. Date: 29 December 2026. No real systems tested. Raw output: [evaluation.json](evidence/evaluation.json), [unit-test log](evidence/unit-tests.log), [static checks](evidence/static-check.log).
 
 ## Result summary

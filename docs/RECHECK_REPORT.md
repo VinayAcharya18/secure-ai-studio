@@ -1,4 +1,6 @@
-# Assignment 1 — environment re-verification
+# Assignment 1 — historical local environment re-verification
+
+**Update:** This report preserves the original local test environment and measurements. The subsequent private GitHub Actions runs supersede its container and CI pending statuses. See [CI verification](CI_VERIFICATION.md) for actual container, deployment, security scan and operational test results.
 **Date:** 29 December 2026 (IST). Scope: checksum-verified saved project copied into a fresh isolated test directory, fictional data only, no third-party systems tested. This supplements the original measured tests. It is not a claim that the candidate personally executed the tests.
 
 ## Executive outcome
