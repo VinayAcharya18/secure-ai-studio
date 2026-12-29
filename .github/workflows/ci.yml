@@ -18,11 +18,16 @@ jobs:
       - run: docker compose config --quiet
       - name: PostgreSQL and worker integration
         run: |
-          SIM_MIN_SECONDS=1 SIM_MAX_SECONDS=1 docker compose up -d --build --wait
+          SIM_MIN_SECONDS=1 SIM_MAX_SECONDS=1 bash scripts/deploy.sh ci-previous
+          SIM_MIN_SECONDS=1 SIM_MAX_SECONDS=1 bash scripts/deploy.sh ci-current
+          test "$(cat data/previous-tag)" = ci-previous
+          SIM_MIN_SECONDS=1 SIM_MAX_SECONDS=1 bash scripts/rollback.sh
+          test "$(cat data/current-tag)" = ci-previous
           docker compose exec -T api python - < scripts/postgres-check.py
           curl -fsS http://127.0.0.1:8080/api/health
           curl -fsS http://127.0.0.1:8080/app.js | grep -F 'const API_BASE = "/api"'
           python scripts/compose-smoke.py
+          APP_TAG=ci-previous python scripts/compose-alert-check.py
       - if: always()
         run: docker compose down -v
   dependency-scan:
@@ -38,7 +43,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {fetch-depth: 0}
-      - run: docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks:v8.24.3 git --redact --exit-code 1 /repo
+      - run: docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks:v8.24.3 git --verbose --redact=100 --exit-code 1 /repo
   image-scan:
     runs-on: ubuntu-latest
     steps:

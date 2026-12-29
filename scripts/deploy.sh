@@ -10,8 +10,9 @@ export APP_TAG="$tag"
 docker compose config --quiet
 docker compose build api worker monitor
 docker compose up -d --wait
+docker compose up -d --no-deps --force-recreate edge
 port="$(grep '^EDGE_PORT=' .env | cut -d= -f2)"; port="${port:-8080}"
-if ! curl --fail --silent --show-error "http://127.0.0.1:$port/api/health" || ! curl --fail --silent "http://127.0.0.1:$port/app.js" | grep -F 'const API_BASE = "/api"'; then
+if ! curl --retry 5 --retry-connrefused --fail --silent --show-error "http://127.0.0.1:$port/api/health" || ! curl --fail --silent "http://127.0.0.1:$port/app.js" | grep -F 'const API_BASE = "/api"'; then
   echo "Smoke failed. Run scripts/rollback.sh $old (if previous tag exists)." >&2
   exit 1
 fi

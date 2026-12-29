@@ -2,6 +2,7 @@
 Run after docker compose up -d --build --wait. Does not change the stack.
 """
 import os,time,json
+from concurrent.futures import ThreadPoolExecutor
 import httpx
 def port(name,default):
     # Read only port values from local .env, never emit secrets.
@@ -31,6 +32,12 @@ with httpx.Client(trust_env=False,timeout=5) as client:
     assert client.get(edge+"/.env").status_code==403
     assert client.get(edge+"/api/jobs").status_code==401
     print("PASS: same-origin frontend, metrics blocked, secret path blocked, anonymous API denied")
+    assert client.post(edge+"/api/login",content=b"x"*17000).status_code==413
+    print("PASS: Nginx rejects oversized request (413)")
+    with ThreadPoolExecutor(max_workers=25) as pool:
+        results=list(pool.map(lambda _:client.get(edge+"/api/challenge"),range(25)))
+    assert any(r.status_code==429 and "text/html" in r.headers.get("content-type","") for r in results),[r.status_code for r in results]
+    print("PASS: Nginx rate-limits bounded burst (429)")
     until("live monitor connected and healthy worker",lambda:(lambda s:s["probe"] and s["available"] and s["metrics"]["workers"]>=1)(client.get(monitor+"/state").json()))
     until("Prometheus ready",lambda:client.get(prometheus+"/-/ready").status_code==200)
     def active_target(job):
