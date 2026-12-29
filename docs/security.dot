@@ -1,0 +1,21 @@
+digraph security {
+ graph [rankdir=TB,bgcolor="#f8fafc",pad=.3,label="SECURITY ARCHITECTURE  |  Trust boundaries",labelloc=t,fontsize=21,fontname="DejaVu Sans"];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=12,color="#94a3b8",fillcolor="white",margin=".18,.12"];
+ edge [fontname="DejaVu Sans",fontsize=10,color="#64748b"];
+ user [label="Untrusted browser / bot\nPublic JS and synthetic content\nNever trust client claims",fillcolor="#fee2e2"];
+ subgraph cluster_edge{label="Boundary 1 · public edge";color="#dc9d9d";style=rounded; edgew [label="Nginx + app challenge\nPath rules · per-IP throttling\nBody limits · proof of work",fillcolor="#ffedd5"];}
+ subgraph cluster_app{label="Boundary 2 · authenticated application";color="#b1d6cd";style=rounded; api [label="API · bearer session hash\nPBKDF2 · RBAC · ownership\nInput validation · CSP",fillcolor="#d1fae5"]; worker [label="Private worker\nNo public port\nLease token / settlement",fillcolor="#d1fae5"];}
+ subgraph cluster_database{label="Boundary 3 · least-privilege data";color="#abc4e8";style=rounded; api_role [label="studio_api\nOwner-scoped RLS"];
+ worker_role [label="studio_worker\nQueue + credit mutations"];
+ observer [label="studio_observer\nStatus/created/seen only"];
+ store [label="Synthetic users · jobs\nPrivate manifest + ledger\nNo external storage",fillcolor="#dbeafe"]; api_role->store;worker_role->store;observer->store;}
+ ci [label="GitHub Actions\nTests · Gitleaks · pip-audit · Trivy\nFail closed on scanner errors",fillcolor="#e0e7ff"];
+ ops [label="Loopback monitor\nRedacted JSON logs\nDenial & volume alerts",fillcolor="#f3e8ff"];
+ user->edgew [label="untrusted"];
+ edgew->api [label="validated request"];
+ api->api_role [label="owner context"];
+ worker->worker_role;
+ api->observer [label="aggregate metrics"];
+ api->ops [label="no prompts/tokens",style=dashed];
+ ci->api [label="release gate",style=dashed,constraint=false];
+}

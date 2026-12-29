@@ -1,0 +1,55 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_abandoned_queued_release (test_studio.TestStudio.test_abandoned_queued_release) ... {"ts": 1798538828.2210011, "service": "api", "event": "job_accepted", "request_id": "7139fb02-ecb9-402b-86e5-368d9aefeab5", "job_id": "c57c03c7-4a37-446a-bfae-523de626288d", "new": true}
+{"ts": 1798538828.221744, "service": "api", "event": "request", "request_id": "7139fb02-ecb9-402b-86e5-368d9aefeab5", "route": "/api/generate", "status": 202, "duration_ms": 7.19}
+ok
+test_async_idempotency_and_capture (test_studio.TestStudio.test_async_idempotency_and_capture) ... {"ts": 1798538828.4986835, "service": "api", "event": "job_accepted", "request_id": "572ef81a-e16f-444e-b88c-dffb8eaf93bd", "job_id": "5037933d-51fa-431b-8808-3dfc48527cf7", "new": true}
+{"ts": 1798538828.499256, "service": "api", "event": "request", "request_id": "572ef81a-e16f-444e-b88c-dffb8eaf93bd", "route": "/api/generate", "status": 202, "duration_ms": 8.76}
+{"ts": 1798538828.5090017, "service": "api", "event": "job_accepted", "request_id": "a0e401f1-90ed-48e0-950e-01c4af18740f", "job_id": "5037933d-51fa-431b-8808-3dfc48527cf7", "new": false}
+{"ts": 1798538828.5151281, "service": "api", "event": "request", "request_id": "a0e401f1-90ed-48e0-950e-01c4af18740f", "route": "/api/generate", "status": 202, "duration_ms": 10.71}
+{"ts": 1798538828.5353963, "service": "api", "event": "request", "request_id": "4efd318d-3a88-4706-893e-7418d71ae355", "route": "jobs_id", "status": 200, "duration_ms": 6.51}
+{"ts": 1798538828.5443273, "service": "api", "event": "request", "request_id": "8c30d0b4-843d-4587-9d98-b323ccbc157a", "route": "jobs_id", "status": 200, "duration_ms": 5.53}
+ok
+test_concurrent_idempotency (test_studio.TestStudio.test_concurrent_idempotency) ... ok
+test_credit_overdraft_and_conflict (test_studio.TestStudio.test_credit_overdraft_and_conflict) ... {"ts": 1798538829.1805031, "service": "api", "event": "job_accepted", "request_id": "b957e806-e8fe-468f-9bdf-4cd615c291dc", "job_id": "997f11c9-8dd3-462d-b405-b1b356be80bf", "new": true}
+{"ts": 1798538829.1808345, "service": "api", "event": "request", "request_id": "b957e806-e8fe-468f-9bdf-4cd615c291dc", "route": "/api/generate", "status": 202, "duration_ms": 3.08}
+{"ts": 1798538829.1881106, "service": "api", "event": "request", "request_id": "1e0a806e-c313-482b-94e7-740acf0195a7", "route": "/api/generate", "status": 409, "duration_ms": 5.06}
+{"ts": 1798538829.193554, "service": "api", "event": "request", "request_id": "3123ff82-37bb-4bca-8eec-f8325a651971", "route": "/api/generate", "status": 409, "duration_ms": 3.26}
+ok
+test_cross_user_and_admin_denial (test_studio.TestStudio.test_cross_user_and_admin_denial) ... {"ts": 1798538829.453356, "service": "api", "event": "job_accepted", "request_id": "850efc36-6732-4aa0-a320-15419fa3130f", "job_id": "46caf150-e1aa-42ee-bcc8-83502d37b132", "new": true}
+{"ts": 1798538829.4537745, "service": "api", "event": "request", "request_id": "850efc36-6732-4aa0-a320-15419fa3130f", "route": "/api/generate", "status": 202, "duration_ms": 4.42}
+{"ts": 1798538829.4642813, "service": "api", "event": "request", "request_id": "a60aa1b6-46f4-4bf8-95b2-da2dad548d8c", "route": "jobs_id", "status": 404, "duration_ms": 5.84}
+{"ts": 1798538829.4739015, "service": "api", "event": "request", "request_id": "c4c4ca87-c590-44b4-bc78-97e601503c01", "route": "jobs_id", "status": 404, "duration_ms": 5.01}
+{"ts": 1798538829.4854796, "service": "api", "event": "request", "request_id": "a57fa0fb-74ab-4e72-b206-9a4e45c817ff", "route": "/api/admin/stats", "status": 403, "duration_ms": 4.59}
+{"ts": 1798538829.4907486, "service": "api", "event": "request", "request_id": "3957116f-faec-4814-9323-acabdc4ddfac", "route": "jobs_id", "status": 401, "duration_ms": 2.98}
+{"ts": 1798538829.4993937, "service": "api", "event": "request", "request_id": "bb39b187-46a4-49ba-a288-f862b660b80d", "route": "/api/jobs", "status": 200, "duration_ms": 5.41}
+ok
+test_expired_leases_and_stale_worker (test_studio.TestStudio.test_expired_leases_and_stale_worker) ... {"ts": 1798538829.7807975, "service": "api", "event": "job_accepted", "request_id": "5ab6180e-de17-43be-a301-32999739fa13", "job_id": "f7f108e7-f0df-4a92-a21d-cc0641df6362", "new": true}
+{"ts": 1798538829.7811787, "service": "api", "event": "request", "request_id": "5ab6180e-de17-43be-a301-32999739fa13", "route": "/api/generate", "status": 202, "duration_ms": 3.18}
+ok
+test_failed_retries_release (test_studio.TestStudio.test_failed_retries_release) ... {"ts": 1798538830.12864, "service": "api", "event": "job_accepted", "request_id": "7daf8fae-d704-4d77-ac69-f949fe243185", "job_id": "382afa71-59da-4fbc-8298-c103939164f8", "new": true}
+{"ts": 1798538830.129088, "service": "api", "event": "request", "request_id": "7daf8fae-d704-4d77-ac69-f949fe243185", "route": "/api/generate", "status": 202, "duration_ms": 8.92}
+ok
+test_no_secret_in_browser_assets (test_studio.TestStudio.test_no_secret_in_browser_assets) ... {"ts": 1798538830.4665537, "service": "api", "event": "request", "request_id": "ccef9acd-46e2-4319-9011-69b5bee79be4", "route": "/app.js", "status": 200, "duration_ms": 3.0}
+{"ts": 1798538830.5153432, "service": "api", "event": "request", "request_id": "5a2d73cc-a100-4b6f-8d93-4b414a412397", "route": "/", "status": 200, "duration_ms": 37.4}
+ok
+test_rate_limit_and_validation (test_studio.TestStudio.test_rate_limit_and_validation) ... {"ts": 1798538830.8692422, "service": "api", "event": "job_accepted", "request_id": "59a2a87b-25e0-4221-a35d-913f47aebfe9", "job_id": "834fe13f-ad83-49d3-b28b-6bc6309ee9b8", "new": true}
+{"ts": 1798538830.869653, "service": "api", "event": "request", "request_id": "59a2a87b-25e0-4221-a35d-913f47aebfe9", "route": "/api/generate", "status": 202, "duration_ms": 4.12}
+{"ts": 1798538830.8776412, "service": "api", "event": "job_accepted", "request_id": "6cd488c7-f07c-47cb-b7d2-29d26f7aaacc", "job_id": "75428e61-598f-4926-abcc-c9562b622fe5", "new": true}
+{"ts": 1798538830.8779547, "service": "api", "event": "request", "request_id": "6cd488c7-f07c-47cb-b7d2-29d26f7aaacc", "route": "/api/generate", "status": 202, "duration_ms": 4.81}
+{"ts": 1798538830.885561, "service": "api", "event": "request", "request_id": "52ef778c-0554-43c8-b2d8-3907d23d658c", "route": "/api/generate", "status": 429, "duration_ms": 4.54}
+{"ts": 1798538830.8909109, "service": "api", "event": "request", "request_id": "fe16181d-9e14-493d-bd96-20b4ff2bdf64", "route": "/api/generate", "status": 400, "duration_ms": 2.13}
+{"ts": 1798538830.8955822, "service": "api", "event": "request", "request_id": "177adc5b-0bae-4450-9163-24708ebc7f55", "route": "other", "status": 403, "duration_ms": 0.1}
+{"ts": 1798538830.8981063, "service": "api", "event": "request", "request_id": "48443ff9-a229-4ae4-82e6-e588daccb447", "route": "/api/generate", "status": 413, "duration_ms": 0.12}
+ok
+test_registration_challenge_and_session_revocation (test_studio.TestStudio.test_registration_challenge_and_session_revocation) ... {"ts": 1798538831.2449045, "service": "api", "event": "request", "request_id": "3e8f3182-1423-478e-9fe1-9acecc015347", "route": "/api/challenge", "status": 200, "duration_ms": 3.85}
+{"ts": 1798538831.3306432, "service": "api", "event": "request", "request_id": "38a83b1e-371a-4e81-a849-2af02ef03415", "route": "/api/register", "status": 201, "duration_ms": 76.64}
+{"ts": 1798538831.3411276, "service": "api", "event": "request", "request_id": "7fc0d068-bd67-4e46-a822-fc6b4257e436", "route": "/api/register", "status": 403, "duration_ms": 4.94}
+{"ts": 1798538831.3461158, "service": "api", "event": "request", "request_id": "9f0f5734-58d8-45a7-b991-dedaef608c04", "route": "/api/logout", "status": 200, "duration_ms": 2.65}
+{"ts": 1798538831.3503375, "service": "api", "event": "request", "request_id": "ea682125-413f-4b1a-8ea5-f77f768c76fd", "route": "/api/me", "status": 401, "duration_ms": 1.75}
+ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.409s
+
+OK

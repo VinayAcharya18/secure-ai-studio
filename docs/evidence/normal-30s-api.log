@@ -1,0 +1,103 @@
+INFO:     Started server process [444]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18700 (Press CTRL+C to quit)
+{"ts": 1798538708.4847274, "service": "api", "event": "request", "request_id": "e73c412e-2f70-4d82-87e6-37b7e50a1d98", "route": "/api/health", "status": 200, "duration_ms": 4.74}
+{"ts": 1798538708.6313357, "service": "api", "event": "job_accepted", "request_id": "17ee8404-1ec6-442b-8722-5189f6064c33", "job_id": "6c6c5db6-cb55-4003-8732-fc071a2aa6b9", "new": true}
+{"ts": 1798538708.6317325, "service": "api", "event": "request", "request_id": "17ee8404-1ec6-442b-8722-5189f6064c33", "route": "/api/generate", "status": 202, "duration_ms": 7.02}
+{"ts": 1798538708.6371157, "service": "api", "event": "request", "request_id": "8d0f0ebc-912e-42b5-a30f-ba5ec47f4429", "route": "jobs_id", "status": 200, "duration_ms": 3.77}
+{"ts": 1798538708.657159, "service": "api", "event": "request", "request_id": "0b069f93-265b-40d7-8368-091bc0fb3115", "route": "/", "status": 200, "duration_ms": 7.62}
+{"ts": 1798538708.661406, "service": "api", "event": "request", "request_id": "c7791cb2-a55b-4a3b-af77-8a45aede9552", "route": "/app.js", "status": 200, "duration_ms": 1.73}
+{"ts": 1798538708.6663332, "service": "api", "event": "request", "request_id": "2489bb46-5a5a-4aba-9c62-232cd8a23023", "route": "/api/health", "status": 200, "duration_ms": 2.31}
+{"ts": 1798538709.6746812, "service": "api", "event": "request", "request_id": "34ebca8c-0ed8-4f14-9061-42c9b0489dfb", "route": "/", "status": 200, "duration_ms": 1.16}
+{"ts": 1798538709.6794064, "service": "api", "event": "request", "request_id": "7107f365-8f4c-4f52-932a-471805197927", "route": "/app.js", "status": 200, "duration_ms": 1.8}
+{"ts": 1798538709.684983, "service": "api", "event": "request", "request_id": "3c8c9ddd-9733-4dd1-aa6c-14bce4d9eb5b", "route": "/api/health", "status": 200, "duration_ms": 3.51}
+{"ts": 1798538710.6956208, "service": "api", "event": "request", "request_id": "7ac42015-741a-4387-a925-2ee76c18cb0b", "route": "/", "status": 200, "duration_ms": 2.84}
+{"ts": 1798538710.7013552, "service": "api", "event": "request", "request_id": "0009822b-8f08-499e-ba58-b12afeedc431", "route": "/app.js", "status": 200, "duration_ms": 2.5}
+{"ts": 1798538710.7093928, "service": "api", "event": "request", "request_id": "75e91f31-e241-4fc3-aafd-d83092f66cbb", "route": "/api/health", "status": 200, "duration_ms": 2.54}
+{"ts": 1798538711.7214239, "service": "api", "event": "request", "request_id": "9a0f6ebd-4cab-4888-96fc-f56c2ecc9184", "route": "/", "status": 200, "duration_ms": 2.51}
+{"ts": 1798538711.7261758, "service": "api", "event": "request", "request_id": "b3c3e4ad-8d04-4039-9158-59cc43fe4735", "route": "/app.js", "status": 200, "duration_ms": 2.52}
+{"ts": 1798538711.7325134, "service": "api", "event": "request", "request_id": "ae9bc7a8-fa34-4ff3-b6c1-fdfac258c36a", "route": "/api/health", "status": 200, "duration_ms": 3.39}
+{"ts": 1798538712.7558165, "service": "api", "event": "request", "request_id": "31d512fe-98c9-4537-a3c2-6a903b38d107", "route": "/", "status": 200, "duration_ms": 14.69}
+{"ts": 1798538712.758986, "service": "api", "event": "request", "request_id": "dec7db55-3b8e-44b6-baee-72a22bd88f41", "route": "/app.js", "status": 200, "duration_ms": 0.83}
+{"ts": 1798538712.7622037, "service": "api", "event": "request", "request_id": "f6f774bc-08b1-4d4f-99ad-19a05b1b3a02", "route": "/api/health", "status": 200, "duration_ms": 1.41}
+{"ts": 1798538713.7713954, "service": "api", "event": "request", "request_id": "d5dc29a5-7aff-4b4a-aab6-676fa06f2eb0", "route": "/", "status": 200, "duration_ms": 1.78}
+{"ts": 1798538713.7747083, "service": "api", "event": "request", "request_id": "ab8298e5-342d-4dcf-87b7-562cd9bf92de", "route": "/app.js", "status": 200, "duration_ms": 0.87}
+{"ts": 1798538713.7783537, "service": "api", "event": "request", "request_id": "c303b711-cd5f-4317-8384-1e1d29eebea9", "route": "/api/health", "status": 200, "duration_ms": 1.59}
+{"ts": 1798538714.8458438, "service": "api", "event": "request", "request_id": "c92b86e0-6d56-4e0a-a64b-df932fa28006", "route": "/", "status": 200, "duration_ms": 1.46}
+{"ts": 1798538714.8496935, "service": "api", "event": "request", "request_id": "c6acb6ca-af07-4313-a599-e0b027233f34", "route": "/app.js", "status": 200, "duration_ms": 0.89}
+{"ts": 1798538714.8567457, "service": "api", "event": "request", "request_id": "70f72ac5-8e44-4760-bb6c-2754ef2eb0bb", "route": "/api/health", "status": 200, "duration_ms": 5.13}
+{"ts": 1798538715.8653045, "service": "api", "event": "request", "request_id": "fd32a918-a8df-41da-ab3d-a76680690567", "route": "/", "status": 200, "duration_ms": 1.77}
+{"ts": 1798538715.8714247, "service": "api", "event": "request", "request_id": "7e4fc229-2c8d-462e-b122-2c47d6fda923", "route": "/app.js", "status": 200, "duration_ms": 1.4}
+{"ts": 1798538715.874424, "service": "api", "event": "request", "request_id": "0b0ab82b-7271-484c-9c88-66e5b78c71f8", "route": "/api/health", "status": 200, "duration_ms": 1.25}
+{"ts": 1798538716.8867767, "service": "api", "event": "request", "request_id": "64b9ccc3-69f2-417d-bd5d-a5239cf136f6", "route": "/", "status": 200, "duration_ms": 4.44}
+{"ts": 1798538716.8922033, "service": "api", "event": "request", "request_id": "d31ca7ab-6bea-4d31-8a0f-41fe1cbb1d7e", "route": "/app.js", "status": 200, "duration_ms": 3.5}
+{"ts": 1798538716.9041955, "service": "api", "event": "request", "request_id": "231f4824-3fdd-4457-90b1-77d48406c67c", "route": "/api/health", "status": 200, "duration_ms": 6.28}
+{"ts": 1798538717.913162, "service": "api", "event": "request", "request_id": "8443c477-7aa4-4ecb-8aa5-f8805c56cadf", "route": "/", "status": 200, "duration_ms": 2.88}
+{"ts": 1798538717.9158711, "service": "api", "event": "request", "request_id": "225e0513-d929-4186-98a6-08ebbb2daa75", "route": "/app.js", "status": 200, "duration_ms": 0.75}
+{"ts": 1798538717.918754, "service": "api", "event": "request", "request_id": "851eadbc-63ea-4468-ae00-ddc0d69648e6", "route": "/api/health", "status": 200, "duration_ms": 1.13}
+{"ts": 1798538718.9250867, "service": "api", "event": "request", "request_id": "dca6a25d-eb08-44b9-a66e-221222070c17", "route": "/", "status": 200, "duration_ms": 1.68}
+{"ts": 1798538718.9296145, "service": "api", "event": "request", "request_id": "28aa2a48-c1d6-473a-8acf-0af4b1373be5", "route": "/app.js", "status": 200, "duration_ms": 1.37}
+{"ts": 1798538718.9638457, "service": "api", "event": "request", "request_id": "a3c2053c-8ac5-49f1-90d3-845068454763", "route": "/api/health", "status": 200, "duration_ms": 1.94}
+{"ts": 1798538719.970078, "service": "api", "event": "request", "request_id": "987d2f30-e582-4f00-a729-69d037e3079e", "route": "/", "status": 200, "duration_ms": 1.13}
+{"ts": 1798538719.973228, "service": "api", "event": "request", "request_id": "6c5a6343-81f1-4cab-a43d-e837a8e41302", "route": "/app.js", "status": 200, "duration_ms": 1.22}
+{"ts": 1798538719.9759545, "service": "api", "event": "request", "request_id": "05a30ada-ce2e-40e6-9dd4-7d7785a923c3", "route": "/api/health", "status": 200, "duration_ms": 1.2}
+{"ts": 1798538720.9836266, "service": "api", "event": "request", "request_id": "e70ce38e-8831-4d90-a9b6-885ce35d2d28", "route": "/", "status": 200, "duration_ms": 1.36}
+{"ts": 1798538720.9887292, "service": "api", "event": "request", "request_id": "7195a747-f491-465a-8306-27b006c39f46", "route": "/app.js", "status": 200, "duration_ms": 0.95}
+{"ts": 1798538720.994685, "service": "api", "event": "request", "request_id": "81ee5b43-d56b-4c67-9a23-223f72f2aae2", "route": "/api/health", "status": 200, "duration_ms": 2.29}
+{"ts": 1798538722.003457, "service": "api", "event": "request", "request_id": "058a3d1d-7d36-4be0-b2b0-cacc17335c49", "route": "/", "status": 200, "duration_ms": 1.04}
+{"ts": 1798538722.0222638, "service": "api", "event": "request", "request_id": "eed7b5e0-eb3c-4589-af9a-b7528f4ce7fd", "route": "/app.js", "status": 200, "duration_ms": 14.81}
+{"ts": 1798538722.0291486, "service": "api", "event": "request", "request_id": "c61a27be-de86-4dc9-ac93-6febf3dbf7ef", "route": "/api/health", "status": 200, "duration_ms": 1.38}
+{"ts": 1798538723.0350199, "service": "api", "event": "request", "request_id": "b2925a3f-5cf9-4b1a-b81e-13659b3d37f3", "route": "/", "status": 200, "duration_ms": 0.94}
+{"ts": 1798538723.037642, "service": "api", "event": "request", "request_id": "40d1eb08-273b-46a1-be9d-5054fea2efcb", "route": "/app.js", "status": 200, "duration_ms": 0.9}
+{"ts": 1798538723.0409126, "service": "api", "event": "request", "request_id": "1d6d7fe2-d878-41de-954a-8751cd5172b2", "route": "/api/health", "status": 200, "duration_ms": 1.33}
+{"ts": 1798538724.0493267, "service": "api", "event": "request", "request_id": "26e7ea08-a0f9-4497-b30e-c73cfe78c46e", "route": "/", "status": 200, "duration_ms": 1.15}
+{"ts": 1798538724.0543537, "service": "api", "event": "request", "request_id": "22105c02-4149-4006-a914-933c93ad8c44", "route": "/app.js", "status": 200, "duration_ms": 2.77}
+{"ts": 1798538724.0581458, "service": "api", "event": "request", "request_id": "0b417b62-6b0e-4e76-ab8f-047e2fc8b89b", "route": "/api/health", "status": 200, "duration_ms": 1.29}
+{"ts": 1798538725.0640442, "service": "api", "event": "request", "request_id": "84f94e03-b91f-4964-ab9c-6f205f1540eb", "route": "/", "status": 200, "duration_ms": 1.14}
+{"ts": 1798538725.0678177, "service": "api", "event": "request", "request_id": "a4f48dd0-7399-4e87-a92c-18286424856c", "route": "/app.js", "status": 200, "duration_ms": 1.3}
+{"ts": 1798538725.072746, "service": "api", "event": "request", "request_id": "bc0fab1c-e6d0-4335-a6f4-a62ba20b1dc1", "route": "/api/health", "status": 200, "duration_ms": 3.02}
+{"ts": 1798538726.0794294, "service": "api", "event": "request", "request_id": "9fa63a05-7223-4134-9685-eda11dffea95", "route": "/", "status": 200, "duration_ms": 1.89}
+{"ts": 1798538726.0829277, "service": "api", "event": "request", "request_id": "5cbde93d-b079-44ba-8c35-3034cd88801d", "route": "/app.js", "status": 200, "duration_ms": 0.88}
+{"ts": 1798538726.0855823, "service": "api", "event": "request", "request_id": "eef4ad3f-ad92-41de-b0db-5ce149570448", "route": "/api/health", "status": 200, "duration_ms": 0.98}
+{"ts": 1798538727.0912185, "service": "api", "event": "request", "request_id": "5784fd97-0105-4ea4-87f5-e491629631da", "route": "/", "status": 200, "duration_ms": 0.95}
+{"ts": 1798538727.0931754, "service": "api", "event": "request", "request_id": "6cdb6656-38fa-459c-a895-410545df9a07", "route": "/app.js", "status": 200, "duration_ms": 0.6}
+{"ts": 1798538727.0956495, "service": "api", "event": "request", "request_id": "51eb1c93-ac6a-41a8-923b-05e680eefa4f", "route": "/api/health", "status": 200, "duration_ms": 1.03}
+{"ts": 1798538728.1033967, "service": "api", "event": "request", "request_id": "3db095a1-273b-4dbe-bd8e-2a1954d5e9fa", "route": "/", "status": 200, "duration_ms": 1.25}
+{"ts": 1798538728.1076694, "service": "api", "event": "request", "request_id": "9e36e370-b3f2-4b2d-9dc3-fd6519e979e8", "route": "/app.js", "status": 200, "duration_ms": 1.63}
+{"ts": 1798538728.1128125, "service": "api", "event": "request", "request_id": "993cf903-e8d8-49f3-95f0-6ac52a45a08d", "route": "/api/health", "status": 200, "duration_ms": 2.16}
+{"ts": 1798538729.1302836, "service": "api", "event": "request", "request_id": "0f83af18-87fd-4972-a60b-ec5f5c656ab0", "route": "/", "status": 200, "duration_ms": 4.57}
+{"ts": 1798538729.1358676, "service": "api", "event": "request", "request_id": "f7e3b9c3-69ea-4627-be2a-9f3235b284d3", "route": "/app.js", "status": 200, "duration_ms": 1.15}
+{"ts": 1798538729.1561558, "service": "api", "event": "request", "request_id": "d92118f9-20a2-421e-8d50-0cace25e5914", "route": "/api/health", "status": 200, "duration_ms": 1.58}
+{"ts": 1798538730.1711798, "service": "api", "event": "request", "request_id": "5d6517cd-bcf4-4f3b-9998-e850611e975b", "route": "/", "status": 200, "duration_ms": 2.24}
+{"ts": 1798538730.1744728, "service": "api", "event": "request", "request_id": "a66ebef6-0c31-4d37-9285-703da3ec799d", "route": "/app.js", "status": 200, "duration_ms": 0.63}
+{"ts": 1798538730.1773968, "service": "api", "event": "request", "request_id": "baeff4a9-196a-4c70-8193-f04e6b33587c", "route": "/api/health", "status": 200, "duration_ms": 1.41}
+{"ts": 1798538731.185507, "service": "api", "event": "request", "request_id": "e5d41545-69fa-40af-8458-bd8b7c500609", "route": "/", "status": 200, "duration_ms": 1.27}
+{"ts": 1798538731.1894162, "service": "api", "event": "request", "request_id": "8ac16931-0c50-4dff-8abb-07bafe33bbec", "route": "/app.js", "status": 200, "duration_ms": 0.89}
+{"ts": 1798538731.1929872, "service": "api", "event": "request", "request_id": "b58c44bc-5229-480a-8a5e-462ff08fd348", "route": "/api/health", "status": 200, "duration_ms": 1.59}
+{"ts": 1798538732.1983068, "service": "api", "event": "request", "request_id": "f1ebb02a-e054-42d2-975a-24f6232a8a85", "route": "/", "status": 200, "duration_ms": 0.92}
+{"ts": 1798538732.200916, "service": "api", "event": "request", "request_id": "c9e8eb78-540f-4113-8f5a-1fc5209abed6", "route": "/app.js", "status": 200, "duration_ms": 0.49}
+{"ts": 1798538732.203637, "service": "api", "event": "request", "request_id": "214329ed-9f6e-4402-b326-b66ab09e57a5", "route": "/api/health", "status": 200, "duration_ms": 1.41}
+{"ts": 1798538733.2708082, "service": "api", "event": "request", "request_id": "f8729c4f-a0ba-4037-b870-c124a7b963a2", "route": "/", "status": 200, "duration_ms": 1.61}
+{"ts": 1798538733.2747328, "service": "api", "event": "request", "request_id": "66df091d-e6fc-4813-b387-e29bb243631c", "route": "/app.js", "status": 200, "duration_ms": 1.06}
+{"ts": 1798538733.2776663, "service": "api", "event": "request", "request_id": "254fb9d4-5c88-4fd9-99b1-4fdf1a9850d6", "route": "/api/health", "status": 200, "duration_ms": 1.09}
+{"ts": 1798538734.2827427, "service": "api", "event": "request", "request_id": "5eb324aa-1027-45cb-ab80-4ea40d36ee9d", "route": "/", "status": 200, "duration_ms": 0.79}
+{"ts": 1798538734.286841, "service": "api", "event": "request", "request_id": "fff22f6f-94d7-44c3-8d96-2f4ead9db209", "route": "/app.js", "status": 200, "duration_ms": 0.76}
+{"ts": 1798538734.290203, "service": "api", "event": "request", "request_id": "3d6a99a4-4d2d-47da-931a-eb4bb07105e4", "route": "/api/health", "status": 200, "duration_ms": 1.58}
+{"ts": 1798538735.2985294, "service": "api", "event": "request", "request_id": "f6b516f7-f62a-49db-bab8-6b395342d311", "route": "/", "status": 200, "duration_ms": 1.0}
+{"ts": 1798538735.3012989, "service": "api", "event": "request", "request_id": "66df01ad-0e56-43b8-b5dd-9ec360eaad5a", "route": "/app.js", "status": 200, "duration_ms": 0.84}
+{"ts": 1798538735.3050537, "service": "api", "event": "request", "request_id": "ee6ee468-4cdb-413b-9301-f083236aaad8", "route": "/api/health", "status": 200, "duration_ms": 1.4}
+{"ts": 1798538736.3198915, "service": "api", "event": "request", "request_id": "452434ee-79c8-429b-a649-69a22a1de10f", "route": "/", "status": 200, "duration_ms": 5.33}
+{"ts": 1798538736.3234718, "service": "api", "event": "request", "request_id": "098d332c-cf43-4130-ad3f-58dca7e5ca27", "route": "/app.js", "status": 200, "duration_ms": 1.24}
+{"ts": 1798538736.327875, "service": "api", "event": "request", "request_id": "336c0592-66cd-4c80-bc0e-e57d3bf99270", "route": "/api/health", "status": 200, "duration_ms": 2.53}
+{"ts": 1798538737.3359904, "service": "api", "event": "request", "request_id": "9fa9fb5a-3022-46fd-845f-a246c3d696ff", "route": "/", "status": 200, "duration_ms": 1.47}
+{"ts": 1798538737.3435318, "service": "api", "event": "request", "request_id": "12144781-7725-4afe-9663-5e5b8a86500e", "route": "/app.js", "status": 200, "duration_ms": 1.8}
+{"ts": 1798538737.351661, "service": "api", "event": "request", "request_id": "a67f3d7a-6ac2-4ec3-8082-6e7d6ec36f66", "route": "/api/health", "status": 200, "duration_ms": 2.28}
+{"ts": 1798538738.3669791, "service": "api", "event": "request", "request_id": "f3b1d1e9-ae82-4302-b811-2a90660dc10d", "route": "/", "status": 200, "duration_ms": 1.46}
+{"ts": 1798538738.3715956, "service": "api", "event": "request", "request_id": "9f232bfa-571d-4715-9b61-482038616386", "route": "/app.js", "status": 200, "duration_ms": 1.19}
+{"ts": 1798538738.3809426, "service": "api", "event": "request", "request_id": "de0633fe-0a83-4d44-9c4f-46651d2a7a46", "route": "/api/health", "status": 200, "duration_ms": 5.55}
+{"ts": 1798538738.7603698, "service": "api", "event": "request", "request_id": "2e49a22b-cd5e-47a5-af9d-904b3d303c0c", "route": "jobs_id", "status": 200, "duration_ms": 5.51}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [444]

@@ -1,0 +1,62 @@
+{
+  "available": true,
+  "probe": true,
+  "alerts": [],
+  "history": [
+    {
+      "ts": 1798538685.050354,
+      "queued": 0,
+      "running": 0,
+      "requests": 0.0
+    },
+    {
+      "ts": 1798538686.0567608,
+      "queued": 0.0,
+      "running": 0.0,
+      "requests": 0.0
+    },
+    {
+      "ts": 1798538687.0753226,
+      "queued": 0.0,
+      "running": 0.0,
+      "requests": 2.94
+    },
+    {
+      "ts": 1798538688.09626,
+      "queued": 0.0,
+      "running": 0.0,
+      "requests": 2.95
+    },
+    {
+      "ts": 1798538689.1132529,
+      "queued": 0.0,
+      "running": 0.0,
+      "requests": 2.96
+    },
+    {
+      "ts": 1798538690.1259131,
+      "queued": 0.0,
+      "running": 0.0,
+      "requests": 2.94
+    }
+  ],
+  "metrics": {
+    "requests": 16.0,
+    "errors": 0,
+    "auth": 0,
+    "limited": 0,
+    "queued": 0.0,
+    "running": 0.0,
+    "succeeded": 0.0,
+    "failed": 0.0,
+    "workers": 1.0,
+    "oldest": 0.0,
+    "latency_ms": 1.8536908750093062,
+    "count": 16.0,
+    "request_rate": 2.94,
+    "error_rate": 0.0,
+    "denial_rate": 0.0,
+    "rate_limited_rate": 0.0
+  },
+  "updated": 1798538690.1259131
+}

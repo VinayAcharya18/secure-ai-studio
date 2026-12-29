@@ -1,0 +1,2 @@
+{"ts": 1798538708.6806655, "service": "worker", "event": "started", "job_id": "6c6c5db6-cb55-4003-8732-fc071a2aa6b9", "request_id": "17ee8404-1ec6-442b-8722-5189f6064c33", "attempt": 1}
+{"ts": 1798538738.6832721, "service": "worker", "event": "processed", "job_id": "6c6c5db6-cb55-4003-8732-fc071a2aa6b9", "request_id": "17ee8404-1ec6-442b-8722-5189f6064c33", "attempt": 1, "accepted": true, "success": true}

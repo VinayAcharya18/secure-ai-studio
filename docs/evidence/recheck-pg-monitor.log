@@ -1,0 +1,15 @@
+{"service": "monitor", "ts": 1798539967.5490158, "probe": false, "metrics_available": false, "alerts": ["FrontendGenerationJourneyBroken", "MetricsUnavailable"]}
+{"service": "monitor", "ts": 1798539968.5739622, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798539969.611567, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798539970.640115, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798539971.6676483, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798539972.697501, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798539973.7484748, "probe": true, "metrics_available": true, "alerts": ["AbnormalAPIRequests"]}
+{"service": "monitor", "ts": 1798539974.78638, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798539975.8251328, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798539976.8650005, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798539977.956474, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798539978.9984658, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798539980.0293138, "probe": false, "metrics_available": true, "alerts": ["FrontendGenerationJourneyBroken"]}
+{"service": "monitor", "ts": 1798539981.0605578, "probe": false, "metrics_available": true, "alerts": ["FrontendGenerationJourneyBroken"]}
+{"service": "monitor", "ts": 1798539982.081477, "probe": true, "metrics_available": true, "alerts": []}

@@ -1,0 +1,28 @@
+{"ts": 1798538939.6146286, "service": "worker", "event": "started", "job_id": "83c7366c-5000-4ef4-b799-e39068917214", "request_id": "d9416289-1a8c-40a9-854a-9adb9a8dfa51", "attempt": 1}
+{"ts": 1798538939.6160152, "service": "worker", "event": "started", "job_id": "70230186-49fc-46f4-af1d-c1772c43e509", "request_id": "f1119795-7158-467c-bb97-930a82a97103", "attempt": 1}
+{"ts": 1798538939.6171725, "service": "worker", "event": "started", "job_id": "d920d839-bf2c-42e8-82b0-91ffe28f4bd0", "request_id": "dabaf2e5-391b-4c4a-9043-2fb52d3558f7", "attempt": 1}
+{"ts": 1798538939.6192646, "service": "worker", "event": "started", "job_id": "f6a42d76-f8dc-403b-87b1-af5cee10d65c", "request_id": "e71d1062-12d6-440c-8ee8-2c58c0047042", "attempt": 1}
+{"ts": 1798538941.6242113, "service": "worker", "event": "processed", "job_id": "83c7366c-5000-4ef4-b799-e39068917214", "request_id": "d9416289-1a8c-40a9-854a-9adb9a8dfa51", "attempt": 1, "accepted": true, "success": false}
+{"ts": 1798538941.6269279, "service": "worker", "event": "processed", "job_id": "d920d839-bf2c-42e8-82b0-91ffe28f4bd0", "request_id": "dabaf2e5-391b-4c4a-9043-2fb52d3558f7", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538941.6338937, "service": "worker", "event": "processed", "job_id": "f6a42d76-f8dc-403b-87b1-af5cee10d65c", "request_id": "e71d1062-12d6-440c-8ee8-2c58c0047042", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538941.643667, "service": "worker", "event": "processed", "job_id": "70230186-49fc-46f4-af1d-c1772c43e509", "request_id": "f1119795-7158-467c-bb97-930a82a97103", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538941.6542795, "service": "worker", "event": "started", "job_id": "4107dc56-2191-42b0-8ef5-a825bcfd3853", "request_id": "bec7e00a-fb82-4fe7-b364-fd2738072032", "attempt": 1}
+{"ts": 1798538941.6553752, "service": "worker", "event": "started", "job_id": "e35a4663-2f77-4e3b-8492-1be0a1db624d", "request_id": "d49e9759-0dc2-4883-a8bd-73be135f6a25", "attempt": 1}
+{"ts": 1798538941.6588907, "service": "worker", "event": "started", "job_id": "d7ef0e8a-7429-4b6d-8097-268c3631658b", "request_id": "7baaef41-50e7-47dc-9650-428e365843e5", "attempt": 1}
+{"ts": 1798538941.6599135, "service": "worker", "event": "started", "job_id": "cb5ff002-7d31-49f6-8a8f-bf1e64812a38", "request_id": "82cd5547-1100-4438-aacb-1bfdd9b27fac", "attempt": 1}
+{"ts": 1798538943.6567044, "service": "worker", "event": "processed", "job_id": "4107dc56-2191-42b0-8ef5-a825bcfd3853", "request_id": "bec7e00a-fb82-4fe7-b364-fd2738072032", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538943.657775, "service": "worker", "event": "processed", "job_id": "e35a4663-2f77-4e3b-8492-1be0a1db624d", "request_id": "d49e9759-0dc2-4883-a8bd-73be135f6a25", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538943.6599276, "service": "worker", "event": "processed", "job_id": "d7ef0e8a-7429-4b6d-8097-268c3631658b", "request_id": "7baaef41-50e7-47dc-9650-428e365843e5", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538943.6618674, "service": "worker", "event": "processed", "job_id": "cb5ff002-7d31-49f6-8a8f-bf1e64812a38", "request_id": "82cd5547-1100-4438-aacb-1bfdd9b27fac", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538943.6663394, "service": "worker", "event": "started", "job_id": "83c7366c-5000-4ef4-b799-e39068917214", "request_id": "d9416289-1a8c-40a9-854a-9adb9a8dfa51", "attempt": 2}
+{"ts": 1798538943.667103, "service": "worker", "event": "started", "job_id": "00fc9ec0-32e7-425b-82cc-b48e7b8dc584", "request_id": "7c2c05dd-c220-4bd8-b705-aa656959961b", "attempt": 1}
+{"ts": 1798538943.6677916, "service": "worker", "event": "started", "job_id": "3bceec5a-24a7-49f5-81a1-ccf9f640d2cc", "request_id": "b50089f3-5115-4b13-964d-a31f71c5d826", "attempt": 1}
+{"ts": 1798538943.6686075, "service": "worker", "event": "started", "job_id": "0bdc05a3-32a2-4cf2-9c9a-45f3b75a9c06", "request_id": "0017191f-367a-4b60-8a94-0f64818108c6", "attempt": 1}
+{"ts": 1798538945.6691058, "service": "worker", "event": "processed", "job_id": "83c7366c-5000-4ef4-b799-e39068917214", "request_id": "d9416289-1a8c-40a9-854a-9adb9a8dfa51", "attempt": 2, "accepted": true, "success": false}
+{"ts": 1798538945.6701303, "service": "worker", "event": "processed", "job_id": "3bceec5a-24a7-49f5-81a1-ccf9f640d2cc", "request_id": "b50089f3-5115-4b13-964d-a31f71c5d826", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538945.671096, "service": "worker", "event": "processed", "job_id": "00fc9ec0-32e7-425b-82cc-b48e7b8dc584", "request_id": "7c2c05dd-c220-4bd8-b705-aa656959961b", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538945.6715932, "service": "worker", "event": "processed", "job_id": "0bdc05a3-32a2-4cf2-9c9a-45f3b75a9c06", "request_id": "0017191f-367a-4b60-8a94-0f64818108c6", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538945.6781006, "service": "worker", "event": "started", "job_id": "c7f283af-1f6b-445d-b3f0-654613b3bda1", "request_id": "7cc82029-e9e3-4e41-96ee-3e75e633868c", "attempt": 1}
+{"ts": 1798538946.1809695, "service": "worker", "event": "started", "job_id": "83c7366c-5000-4ef4-b799-e39068917214", "request_id": "d9416289-1a8c-40a9-854a-9adb9a8dfa51", "attempt": 3}
+{"ts": 1798538947.680404, "service": "worker", "event": "processed", "job_id": "c7f283af-1f6b-445d-b3f0-654613b3bda1", "request_id": "7cc82029-e9e3-4e41-96ee-3e75e633868c", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798538948.1821973, "service": "worker", "event": "processed", "job_id": "83c7366c-5000-4ef4-b799-e39068917214", "request_id": "d9416289-1a8c-40a9-854a-9adb9a8dfa51", "attempt": 3, "accepted": true, "success": false}

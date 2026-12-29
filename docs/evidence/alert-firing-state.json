@@ -1,0 +1,75 @@
+{
+  "available": true,
+  "probe": false,
+  "alerts": [
+    {
+      "name": "FrontendGenerationJourneyBroken",
+      "state": "FIRING",
+      "detail": "Check deployed API base and edge health immediately.",
+      "severity": "critical"
+    },
+    {
+      "name": "RepeatedAuthorizationFailures",
+      "state": "FIRING",
+      "detail": "Review synthetic or malicious authorization denials.",
+      "severity": "warning"
+    },
+    {
+      "name": "AbnormalAPIRequests",
+      "state": "FIRING",
+      "detail": "Review rate limits and request patterns.",
+      "severity": "warning"
+    }
+  ],
+  "history": [
+    {
+      "ts": 1798538700.5333064,
+      "queued": 0,
+      "running": 0,
+      "requests": 0.0
+    },
+    {
+      "ts": 1798538701.5403497,
+      "queued": 0.0,
+      "running": 0.0,
+      "requests": 0.0
+    },
+    {
+      "ts": 1798538702.5704541,
+      "queued": 0.0,
+      "running": 0.0,
+      "requests": 3.93
+    },
+    {
+      "ts": 1798538703.5889924,
+      "queued": 0.0,
+      "running": 0.0,
+      "requests": 100.34
+    },
+    {
+      "ts": 1798538704.615559,
+      "queued": 0.0,
+      "running": 0.0,
+      "requests": 38.58
+    }
+  ],
+  "metrics": {
+    "requests": 150.0,
+    "errors": 0,
+    "auth": 3.0,
+    "limited": 10.0,
+    "queued": 0.0,
+    "running": 0.0,
+    "succeeded": 1.0,
+    "failed": 0.0,
+    "workers": 1.0,
+    "oldest": 0.0,
+    "latency_ms": 3.4772152600044137,
+    "count": 150.0,
+    "request_rate": 38.58,
+    "error_rate": 0.0,
+    "denial_rate": 0.99,
+    "rate_limited_rate": 9.89
+  },
+  "updated": 1798538704.615559
+}

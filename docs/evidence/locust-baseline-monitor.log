@@ -1,0 +1,25 @@
+{"service": "monitor", "ts": 1798540057.8392732, "probe": false, "metrics_available": false, "alerts": ["FrontendGenerationJourneyBroken", "MetricsUnavailable"]}
+{"service": "monitor", "ts": 1798540058.8479815, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540059.89562, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540060.91378, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540061.9382799, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540062.9537585, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540063.9922981, "probe": true, "metrics_available": true, "alerts": ["QueueBacklog", "AbnormalAPIRequests"]}
+{"service": "monitor", "ts": 1798540065.6071804, "probe": true, "metrics_available": true, "alerts": ["QueueBacklog", "AbnormalAPIRequests"]}
+{"service": "monitor", "ts": 1798540066.6283383, "probe": true, "metrics_available": true, "alerts": ["QueueBacklog"]}
+{"service": "monitor", "ts": 1798540067.6544704, "probe": true, "metrics_available": true, "alerts": ["QueueBacklog"]}
+{"service": "monitor", "ts": 1798540068.6841598, "probe": true, "metrics_available": true, "alerts": ["QueueBacklog"]}
+{"service": "monitor", "ts": 1798540069.7087965, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540070.7323265, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540071.7543974, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540072.7779443, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540073.792105, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540074.8033988, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540075.8289318, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540076.8434298, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540077.8726482, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540078.8888123, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540079.9108512, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540080.924563, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540081.937813, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798540082.9526615, "probe": true, "metrics_available": true, "alerts": []}

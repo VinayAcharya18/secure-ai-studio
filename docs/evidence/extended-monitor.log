@@ -1,0 +1,11 @@
+{"service": "monitor", "ts": 1798538937.1698704, "probe": false, "metrics_available": false, "alerts": ["FrontendGenerationJourneyBroken", "MetricsUnavailable"]}
+{"service": "monitor", "ts": 1798538938.1848822, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798538939.210507, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798538940.2877626, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798538941.311253, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798538942.3491583, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798538943.366991, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798538944.383689, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798538945.3991766, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798538946.4141397, "probe": true, "metrics_available": true, "alerts": []}
+{"service": "monitor", "ts": 1798538947.4309711, "probe": true, "metrics_available": true, "alerts": []}

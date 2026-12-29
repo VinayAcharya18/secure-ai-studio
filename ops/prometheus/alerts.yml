@@ -1,0 +1,40 @@
+groups:
+  - name: operations
+    rules:
+      - alert: FrontendGenerationJourneyBroken
+        expr: studio_frontend_probe_success == 0 or up{job="studio-probe"} == 0
+        for: 30s
+        labels: {severity: critical}
+        annotations: {summary: "Frontend API configuration or availability failed", action: "Check app.js and same-origin health; rollback if deployment related"}
+      - alert: WorkerUnavailable
+        expr: studio_workers == 0 or up{job="studio-api"} == 0
+        for: 1m
+        labels: {severity: critical}
+        annotations: {summary: "Worker/metrics unavailable", action: "Inspect worker logs and leases"}
+      - alert: QueueBacklog
+        expr: studio_jobs{status="queued"} > 20 or studio_queue_oldest_seconds > 180
+        for: 2m
+        labels: {severity: warning}
+        annotations: {summary: "Queue backlog", action: "Inspect queue age and scale worker capacity"}
+      - alert: HighAPIErrorRate
+        expr: sum(rate(studio_http_requests_total{status=~"5.."}[2m])) > 0.2
+        for: 1m
+        labels: {severity: critical}
+        annotations: {summary: "API 5xx elevated", action: "Trace request IDs and roll back"}
+      - alert: GenerationFailures
+        expr: sum(studio_jobs{status="failed"}) / clamp_min(sum(studio_jobs{status=~"failed|succeeded"}),1) > 0.05
+        for: 1m
+        labels: {severity: warning}
+        annotations: {summary: "Terminal jobs failing", action: "Check errors and refunds"}
+  - name: security
+    rules:
+      - alert: RepeatedAuthorizationFailures
+        expr: sum(increase(studio_http_requests_total{status=~"401|403"}[2m])) > 10
+        for: 15s
+        labels: {severity: warning}
+        annotations: {summary: "Repeated authorization failures", action: "Inspect auth events and rate limit clients"}
+      - alert: AbnormalAPIRequests
+        expr: sum(rate(studio_http_requests_total[1m])) > 10 or sum(increase(studio_http_requests_total{status="429"}[1m])) > 10
+        for: 15s
+        labels: {severity: warning}
+        annotations: {summary: "API request flood or rate limiting", action: "Review edge logs, throttle or block abusive clients"}

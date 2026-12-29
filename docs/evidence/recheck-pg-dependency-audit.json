@@ -1,0 +1,1 @@
+{"dependencies": [{"name": "psycopg", "version": "3.3.11", "vulns": []}, {"name": "psycopg-binary", "version": "3.3.11", "vulns": []}], "fixes": []}

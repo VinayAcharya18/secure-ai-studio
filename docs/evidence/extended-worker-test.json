@@ -1,0 +1,26 @@
+{
+  "submitted": 12,
+  "final": {
+    "queued": 0,
+    "running": 0,
+    "succeeded": 11,
+    "failed": 1,
+    "workers": 1,
+    "oldest_seconds": 0
+  },
+  "failure_job": {
+    "id": "83c7366c-5000-4ef4-b799-e39068917214",
+    "status": "failed",
+    "attempt": 3,
+    "created": 1798538939.218576,
+    "updated": 1798538948.1818953,
+    "error": "Simulated generation failure",
+    "request_id": "d9416289-1a8c-40a9-854a-9adb9a8dfa51"
+  },
+  "failed_job_credits": {
+    "balance": 100,
+    "reserved": 0,
+    "available": 100
+  },
+  "active_queue_captured": true
+}

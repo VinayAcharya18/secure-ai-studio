@@ -1,0 +1,4 @@
+{"ts": 1798539969.0746882, "service": "worker", "event": "started", "job_id": "3da91c8b-1c69-41d8-9118-d692649664b0", "request_id": "pg-check", "attempt": 1}
+{"ts": 1798539970.0845177, "service": "worker", "event": "processed", "job_id": "3da91c8b-1c69-41d8-9118-d692649664b0", "request_id": "pg-check", "attempt": 1, "accepted": true, "success": true}
+{"ts": 1798539973.3987904, "service": "worker", "event": "started", "job_id": "42a63bdc-3b0a-4e99-b234-84a3303e4cd0", "request_id": "e4b7b652-f862-40e9-a0a2-111db4fdc1c6", "attempt": 1}
+{"ts": 1798539974.4148195, "service": "worker", "event": "processed", "job_id": "42a63bdc-3b0a-4e99-b234-84a3303e4cd0", "request_id": "e4b7b652-f862-40e9-a0a2-111db4fdc1c6", "attempt": 1, "accepted": true, "success": true}

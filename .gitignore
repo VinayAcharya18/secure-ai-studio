@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+*.log
+__pycache__/
+.pytest_cache/
+.venv/
+data/
+secrets/
+.DS_Store
+
+load-accounts.json

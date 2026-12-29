@@ -1,0 +1,50 @@
+{
+  "available": true,
+  "probe": true,
+  "alerts": [],
+  "history": [
+    {
+      "ts": 1798538937.1698704,
+      "queued": 0,
+      "running": 0,
+      "requests": 0.0
+    },
+    {
+      "ts": 1798538938.1848822,
+      "queued": 0.0,
+      "running": 0.0,
+      "requests": 0.0
+    },
+    {
+      "ts": 1798538939.210507,
+      "queued": 7.0,
+      "running": 0.0,
+      "requests": 9.27
+    },
+    {
+      "ts": 1798538940.2877626,
+      "queued": 8.0,
+      "running": 4.0,
+      "requests": 7.82
+    }
+  ],
+  "metrics": {
+    "requests": 22.0,
+    "errors": 0,
+    "auth": 0,
+    "limited": 0,
+    "queued": 8.0,
+    "running": 4.0,
+    "succeeded": 0.0,
+    "failed": 0.0,
+    "workers": 1.0,
+    "oldest": 1.04,
+    "latency_ms": 64.93857486363844,
+    "count": 22.0,
+    "request_rate": 7.82,
+    "error_rate": 0.0,
+    "denial_rate": 0.0,
+    "rate_limited_rate": 0.0
+  },
+  "updated": 1798538940.2877626
+}

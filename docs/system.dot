@@ -1,0 +1,20 @@
+digraph studio {
+ graph [rankdir=TB,bgcolor="#f8fafc",pad=.3,label="SECURE AI STUDIO  |  System architecture",labelloc=t,fontsize=21,fontname="DejaVu Sans"];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=12,color="#94a3b8",fillcolor="white",margin=".17,.12"];
+ edge [fontname="DejaVu Sans",fontsize=10,color="#64748b"];
+ browser [label="Browser\nHTML / CSS / JS\nSame-origin API"];
+ subgraph cluster_edge {label="Edge network";color="#b8c7ef";style=rounded; nginx [label="Nginx edge\nWAF-style rules\nRate limits / body cap",fillcolor="#e0e7ff"];}
+ subgraph cluster_app {label="Application & private processing";color="#a7d8d2";style=rounded; api [label="FastAPI\nAuth · RBAC · validation\nCredit reservation",fillcolor="#d1fae5"]; worker [label="Worker process / container\n30–90 sec simulation\nRetry + lease reconciliation",fillcolor="#d1fae5"];}
+ subgraph cluster_data {label="Internal data network";color="#b7c9e1";style=rounded; db [label="PostgreSQL\nRow-level security · role grants\nAccounts + immutable ledger rows",fillcolor="#dbeafe"]; queue [label="Durable SQL job queue\nAtomic job + reserve\nLease / claim / status",fillcolor="#dbeafe"]; queue -> db [label="same database",style=dashed,arrowhead=none];}
+ subgraph cluster_monitor {label="Loopback-only operations";color="#dac8ef";style=rounded; monitor [label="Independent synthetic probe\nLive dashboard + local alerts",fillcolor="#f3e8ff"]; prom [label="Prometheus + Grafana\nMetrics / alert rules"]; alert [label="Alertmanager\nLocal webhook"];prom -> alert;alert -> monitor;}
+ browser -> nginx [label="HTTP demo"];
+ nginx -> api [label="same origin"];
+ api -> queue [label="enqueue / status"]
+ {rank=same; api; worker;};
+ api -> db [label="auth + credits"];
+ worker -> queue [label="claim / settle",dir=both];
+ worker -> db [label="capture / release"];
+ api -> prom [label="metrics scrape",style=dashed];
+ monitor -> nginx [label="probe",style=dashed,constraint=false];
+ monitor -> api [label="metrics",style=dashed,constraint=false];
+}

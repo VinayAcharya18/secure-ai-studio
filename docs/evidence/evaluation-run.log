@@ -1,0 +1,10 @@
+Running baseline
+Completed baseline
+Running hardened
+Browser capture unavailable: TargetClosedError ; rendering live-state snapshot
+Completed hardened
+Running security
+Browser capture unavailable: TargetClosedError ; rendering live-state snapshot
+Completed security
+Running normal
+Completed normal

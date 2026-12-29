@@ -1,0 +1,23 @@
+/tmp/studio-audit-deps/python/locust/user/users.py:35: DeprecationWarning: geventhttpclient.useragent.ConnectionError is deprecated, use RequestError
+  from geventhttpclient.useragent import ConnectionError
+/tmp/studio-audit-deps/python/locust/contrib/fasthttp.py:30: DeprecationWarning: geventhttpclient.useragent.ConnectionError is deprecated, use RequestError
+  from geventhttpclient.useragent import CompatRequest, CompatResponse, ConnectionError, UserAgent
+[2026-12-29 10:28:12,054] 34a911a895ba/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-29 10:28:12,054] 34a911a895ba/INFO/locust.main: Run time limit set to 20 seconds
+[2026-12-29 10:28:12,055] 34a911a895ba/INFO/locust.runners: Ramping to 50 users at a rate of 50.00 per second
+[2026-12-29 10:28:12,058] 34a911a895ba/INFO/locust.runners: All users spawned: {"JobUser": 50} (50 total users)
+[2026-12-29 10:28:31,719] 34a911a895ba/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-29 10:28:31,756] 34a911a895ba/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     POST /api/generate                                                                50     0(0.00%) |    408     299     607    390 |   76.42        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                        50     0(0.00%) |    408     299     607    390 |   76.42        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     POST /api/generate                                                                    390    410    450    490    510    540    607    607    607    607    607     50
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            390    410    450    490    510    540    607    607    607    607    607     50
+

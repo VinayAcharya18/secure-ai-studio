@@ -1,0 +1,34 @@
+
+CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY, email TEXT UNIQUE NOT NULL, password TEXT NOT NULL, role TEXT NOT NULL DEFAULT 'user');
+CREATE TABLE IF NOT EXISTS accounts(owner TEXT PRIMARY KEY REFERENCES users(id), balance INTEGER NOT NULL CHECK(balance>=0), reserved INTEGER NOT NULL DEFAULT 0 CHECK(reserved>=0 AND reserved<=balance));
+CREATE TABLE IF NOT EXISTS sessions(token_hash TEXT PRIMARY KEY, owner TEXT NOT NULL REFERENCES users(id), expires DOUBLE PRECISION NOT NULL);
+CREATE TABLE IF NOT EXISTS jobs(id TEXT PRIMARY KEY, owner TEXT NOT NULL REFERENCES users(id), idem TEXT NOT NULL, prompt TEXT NOT NULL, status TEXT NOT NULL CHECK(status IN ('queued','running','succeeded','failed')), attempt INTEGER NOT NULL DEFAULT 0, ready DOUBLE PRECISION NOT NULL, lease DOUBLE PRECISION, lease_token TEXT, created DOUBLE PRECISION NOT NULL, updated DOUBLE PRECISION NOT NULL, result TEXT, error TEXT, request_id TEXT NOT NULL, UNIQUE(owner,idem));
+CREATE INDEX IF NOT EXISTS jobs_queue ON jobs(status,ready,created);
+CREATE TABLE IF NOT EXISTS ledger(job_id TEXT NOT NULL REFERENCES jobs(id), owner TEXT NOT NULL REFERENCES users(id), event TEXT NOT NULL CHECK(event IN ('reserve','capture','release')), created DOUBLE PRECISION NOT NULL, PRIMARY KEY(job_id,event));
+CREATE TABLE IF NOT EXISTS heartbeats(worker TEXT PRIMARY KEY, seen DOUBLE PRECISION NOT NULL);
+
+REVOKE ALL ON ALL TABLES IN SCHEMA public FROM PUBLIC;
+GRANT USAGE ON SCHEMA public TO studio_api, studio_worker, studio_observer;
+GRANT SELECT ON users TO studio_api;
+GRANT INSERT(id,email,password) ON users TO studio_api;
+GRANT SELECT,INSERT,DELETE ON sessions TO studio_api;
+GRANT SELECT,INSERT,UPDATE ON accounts TO studio_api;
+GRANT SELECT,INSERT ON jobs,ledger TO studio_api;
+GRANT SELECT,UPDATE ON jobs,accounts TO studio_worker;
+GRANT SELECT,INSERT ON ledger TO studio_worker;
+GRANT SELECT,INSERT,UPDATE ON heartbeats TO studio_worker;
+GRANT SELECT(status,created) ON jobs TO studio_observer;
+GRANT SELECT(seen) ON heartbeats TO studio_observer;
+ALTER TABLE jobs ENABLE ROW LEVEL SECURITY;
+ALTER TABLE jobs FORCE ROW LEVEL SECURITY;
+ALTER TABLE accounts ENABLE ROW LEVEL SECURITY;
+ALTER TABLE accounts FORCE ROW LEVEL SECURITY;
+ALTER TABLE ledger ENABLE ROW LEVEL SECURITY;
+ALTER TABLE ledger FORCE ROW LEVEL SECURITY;
+CREATE POLICY api_jobs ON jobs TO studio_api USING (owner=current_setting('app.owner',true)) WITH CHECK(owner=current_setting('app.owner',true));
+CREATE POLICY api_accounts ON accounts TO studio_api USING (owner=current_setting('app.owner',true)) WITH CHECK(owner=current_setting('app.owner',true));
+CREATE POLICY api_ledger ON ledger TO studio_api USING (owner=current_setting('app.owner',true)) WITH CHECK(owner=current_setting('app.owner',true));
+CREATE POLICY worker_jobs ON jobs TO studio_worker USING (true) WITH CHECK(true);
+CREATE POLICY worker_accounts ON accounts TO studio_worker USING (true) WITH CHECK(true);
+CREATE POLICY worker_ledger ON ledger TO studio_worker USING (true) WITH CHECK(true);
+CREATE POLICY observer_jobs ON jobs FOR SELECT TO studio_observer USING (true);

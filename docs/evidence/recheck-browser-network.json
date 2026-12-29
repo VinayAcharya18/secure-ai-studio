@@ -1,0 +1,90 @@
+[
+  {
+    "url": "/",
+    "status": 200
+  },
+  {
+    "url": "/style.css",
+    "status": 200
+  },
+  {
+    "url": "/app.js",
+    "status": 200
+  },
+  {
+    "url": "/api/challenge",
+    "status": 200
+  },
+  {
+    "url": "/api/register",
+    "status": 201
+  },
+  {
+    "url": "/api/login",
+    "status": 200
+  },
+  {
+    "url": "/api/me",
+    "status": 200
+  },
+  {
+    "url": "/api/jobs",
+    "status": 200
+  },
+  {
+    "url": "/api/generate",
+    "status": 202
+  },
+  {
+    "url": "/api/me",
+    "status": 200
+  },
+  {
+    "url": "/api/jobs",
+    "status": 200
+  },
+  {
+    "url": "/api/me",
+    "status": 200
+  },
+  {
+    "url": "/api/jobs",
+    "status": 200
+  },
+  {
+    "url": "/api/me",
+    "status": 200
+  },
+  {
+    "url": "/api/jobs",
+    "status": 200
+  },
+  {
+    "url": "/api/jobs/42a63bdc-3b0a-4e99-b234-84a3303e4cd0/download",
+    "status": 200
+  },
+  {
+    "url": "/api/logout",
+    "status": 200
+  },
+  {
+    "url": "/",
+    "status": 200
+  },
+  {
+    "url": "/state",
+    "status": 200
+  },
+  {
+    "url": "/state",
+    "status": 200
+  },
+  {
+    "url": "/state",
+    "status": 200
+  },
+  {
+    "url": "/state",
+    "status": 200
+  }
+]

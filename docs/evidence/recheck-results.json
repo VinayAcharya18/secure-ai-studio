@@ -1,0 +1,14 @@
+{
+  "postgres_version": "PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit",
+  "actual_schema_and_role_init": "PASS",
+  "postgres_script": "PostgreSQL RLS, cross-user denial, separate worker, credit settlement: PASS",
+  "api_cannot_insert_admin": "PASS",
+  "api_cannot_read_heartbeats": "PASS",
+  "api_cannot_update_job": "PASS",
+  "observer_cannot_read_prompt": "PASS",
+  "worker_cannot_read_passwords": "PASS",
+  "browser_signup_signin_generate_download_logout": "PASS",
+  "actual_browser_alert_delay_seconds": 1.3,
+  "alert_recovered_after_restore": "PASS",
+  "real_postgresql_metrics": "PASS"
+}

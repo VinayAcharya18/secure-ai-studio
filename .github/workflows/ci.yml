@@ -1,0 +1,54 @@
+name: DevSecOps verification
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt httpx
+      - run: python -m unittest discover -s tests -v
+      - run: python -m compileall -q studio scripts
+      - run: python scripts/init-env.py
+      - run: docker compose config --quiet
+      - name: PostgreSQL and worker integration
+        run: |
+          SIM_MIN_SECONDS=1 SIM_MAX_SECONDS=1 docker compose up -d --build --wait
+          docker compose exec -T api python - < scripts/postgres-check.py
+          curl -fsS http://127.0.0.1:8080/api/health
+          curl -fsS http://127.0.0.1:8080/app.js | grep -F 'const API_BASE = "/api"'
+          python scripts/compose-smoke.py
+      - if: always()
+        run: docker compose down -v
+  dependency-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pip-audit
+      - run: pip-audit -r requirements.txt
+  secret-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - run: docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks:v8.24.3 git --redact --exit-code 1 /repo
+  image-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t studio-scan:ci .
+      - run: docker save studio-scan:ci -o studio-image.tar
+      - name: Block HIGH and CRITICAL image vulnerabilities
+        run: |
+          docker run --rm -v "$PWD:/scan:ro" aquasec/trivy:0.62.1 image --input /scan/studio-image.tar --severity HIGH,CRITICAL --exit-code 1 --no-progress
+      - name: Report LOW and MEDIUM warnings
+        if: always()
+        run: |
+          docker run --rm -v "$PWD:/scan:ro" aquasec/trivy:0.62.1 image --input /scan/studio-image.tar --severity LOW,MEDIUM --exit-code 0 --no-progress

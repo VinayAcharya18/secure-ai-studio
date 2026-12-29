@@ -1,0 +1,33 @@
+# TYPE studio_http_requests_total counter
+studio_http_requests_total{route="/api/health",status="200"} 13
+studio_http_requests_total{route="/",status="200"} 15
+studio_http_requests_total{route="/app.js",status="200"} 15
+studio_http_requests_total{route="/style.css",status="200"} 1
+studio_http_requests_total{route="/api/challenge",status="200"} 1
+studio_http_requests_total{route="/api/register",status="201"} 1
+studio_http_requests_total{route="/api/login",status="200"} 1
+studio_http_requests_total{route="/api/me",status="200"} 4
+studio_http_requests_total{route="/api/jobs",status="200"} 4
+studio_http_requests_total{route="/api/generate",status="202"} 1
+studio_http_requests_total{route="jobs_id",status="200"} 1
+studio_http_requests_total{route="/api/logout",status="200"} 1
+# TYPE studio_http_duration_seconds histogram
+studio_http_duration_seconds_bucket{le="0.05"} 55
+studio_http_duration_seconds_bucket{le="0.1"} 56
+studio_http_duration_seconds_bucket{le="0.25"} 58
+studio_http_duration_seconds_bucket{le="0.5"} 58
+studio_http_duration_seconds_bucket{le="1"} 58
+studio_http_duration_seconds_bucket{le="2"} 58
+studio_http_duration_seconds_bucket{le="5"} 58
+studio_http_duration_seconds_bucket{le="30"} 58
+studio_http_duration_seconds_bucket{le="90"} 58
+studio_http_duration_seconds_bucket{le="+Inf"} 58
+studio_http_duration_seconds_sum 0.8496218499994939
+studio_http_duration_seconds_count 58
+# TYPE studio_jobs gauge
+studio_jobs{status="queued"} 0
+studio_jobs{status="running"} 0
+studio_jobs{status="succeeded"} 2
+studio_jobs{status="failed"} 0
+studio_workers 1
+studio_queue_oldest_seconds 0

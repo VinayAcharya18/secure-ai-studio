@@ -1,0 +1,26 @@
+PASS: syntax parsing for 26 files
+studio/__init__.py
+studio/api.py
+studio/auth.py
+studio/db.py
+studio/monitor.py
+studio/worker.py
+scripts/evaluate.py
+scripts/extra-evaluation.py
+scripts/init-env.py
+scripts/postgres-check.py
+scripts/render-docs.py
+scripts/seed-load.py
+scripts/static-check.py
+tests/test_studio.py
+.github/workflows/ci.yml
+ops/alertmanager/alertmanager.yml
+ops/prometheus/alerts.yml
+ops/prometheus/prometheus.yml
+ops/grafana/provisioning/datasources/prometheus.yml
+ops/grafana/provisioning/dashboards/studio.yml
+compose.yaml
+ops/grafana/dashboards/studio.json
+scripts/deploy.sh
+scripts/rollback.sh
+NOTE: parsing is not runtime verification or vulnerability scanning.
