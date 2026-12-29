@@ -1,0 +1,4 @@
+# Exact historical fingerprints only: detect-secrets non-credential report hashes; reviewed 2026-12-29.
+4c3d3a686d074f0d053f2775c11330ea1246abce:docs/evidence/recheck-secret-scan.json:generic-api-key:136
+4c3d3a686d074f0d053f2775c11330ea1246abce:docs/evidence/recheck-secret-scan.json:generic-api-key:145
+4c3d3a686d074f0d053f2775c11330ea1246abce:docs/evidence/recheck-secret-scan.json:generic-api-key:154
